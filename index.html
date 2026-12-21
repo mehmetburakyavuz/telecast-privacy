@@ -6,7 +6,7 @@
     <title>Telecast IPTV Player — Privacy Policy</title>
     <meta
       name="description"
-      content="Privacy policy for Telecast IPTV Player (com.telecast.iptvplayer): the app collects no personal data."
+      content="Privacy policy for Telecast IPTV Player (com.telecast.iptvplayer): the developer collects no personal data; ads are served by Google AdMob."
     />
     <style>
       :root {
@@ -133,13 +133,20 @@
     <main>
       <h1>Privacy Policy — Telecast IPTV Player</h1>
       <p class="meta">Application ID: <code>com.telecast.iptvplayer</code></p>
-      <p class="meta">Effective date: 20 September 2026</p>
+      <p class="meta">Effective date: 21 December 2026</p>
 
       <div class="lede">
         <p>
-          <strong>Telecast IPTV Player does not collect any personal data.</strong> There is no
-          account to create, nothing is sent to the developer, and the app contains no advertising,
-          analytics or crash-reporting service. Everything you enter stays on your device.
+          <strong>The developer of Telecast IPTV Player does not collect any personal data.</strong>
+          There is no account to create, nothing is sent to the developer, and your IPTV credentials,
+          catalogue and viewing history stay on your device.
+        </p>
+        <p>
+          <strong>The app shows ads served by Google AdMob.</strong> To deliver and measure those
+          ads, Google's advertising SDK collects certain device data, described in section 3. Where
+          the law requires it (for example in the EEA, the UK and Switzerland) you are asked for
+          consent before any ad is requested, and you can change your choice later in the app's
+          settings.
         </p>
       </div>
 
@@ -153,30 +160,54 @@
         To use it you enter the address and credentials of an IPTV service you already subscribe to
         (an Xtream Codes panel or an M3U playlist). All content you see comes from that service. The
         developer of this app is not affiliated with any IPTV provider and has no control over, or
-        knowledge of, what a given provider makes available.
+        knowledge of, what a given provider makes available. Use the app only with content you have
+        the right to watch.
       </p>
 
-      <h2>2. Data we collect: none</h2>
+      <h2>2. Data the developer collects: none</h2>
       <p>
-        The developer collects, receives and stores nothing. Specifically, this app does not
-        collect:
+        The developer collects, receives and stores nothing. There is no server operated by the
+        developer for this app to talk to, and the app contains no analytics or crash-reporting
+        service. In particular, the developer never receives:
       </p>
       <ul>
         <li>your name, email address, phone number or any other identifying detail;</li>
         <li>your IPTV provider address, username or password;</li>
         <li>what you watch, search for or mark as a favourite;</li>
         <li>your location;</li>
-        <li>your contacts, photos, files or other media;</li>
-        <li>an advertising identifier;</li>
-        <li>usage or analytics data;</li>
-        <li>crash or diagnostic reports.</li>
+        <li>your contacts, photos, files or other media.</li>
+      </ul>
+
+      <h2>3. Advertising (Google AdMob)</h2>
+      <p>
+        Ads in the app are provided by Google AdMob, a service of Google LLC (Google Ireland Limited
+        for users in the EEA and Switzerland). When an ad is requested, Google's SDK collects and
+        processes, under Google's own privacy policy:
+      </p>
+      <ul>
+        <li>your device's advertising ID and an app-set ID;</li>
+        <li>your IP address, which may be used to estimate your general (not precise) location;</li>
+        <li>device and app information, such as device model, operating system and app version;</li>
+        <li>interactions with ads, such as views and taps;</li>
+        <li>diagnostic data about ad loading and performance.</li>
       </ul>
       <p>
-        This version of the app contains no advertising, no analytics service and no crash-reporting
-        service. There is no server operated by the developer for this app to talk to.
+        Google uses this data to deliver ads, measure them, limit how often you see the same ad, and
+        prevent fraud. Ads are never shown on top of a playing video.
+      </p>
+      <p>
+        <strong>Your choices.</strong> In the EEA, the UK and Switzerland the app shows Google's
+        consent form before requesting any ad; you can reopen it from the app's settings at any time.
+        On any Android device you can reset or delete your advertising ID under
+        <em>Settings → Privacy → Ads</em>, which stops it being used for personalised ads. How Google
+        uses data from apps that use its services is explained at
+        <a href="https://policies.google.com/technologies/partner-sites"
+          >policies.google.com/technologies/partner-sites</a
+        >, and Google's privacy policy is at
+        <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
       </p>
 
-      <h2>3. What is stored on your device</h2>
+      <h2>4. What is stored on your device</h2>
       <p>
         The app stores the following locally, on your device only. None of it is transmitted to the
         developer or to any third party:
@@ -194,7 +225,7 @@
         </li>
         <li>
           <strong>Your preferences and history</strong> — favourites, resume positions, language and
-          playback settings.
+          playback settings, and, if you watch a rewarded ad, when your ad-free period ends.
         </li>
         <li>
           <strong>Your parental-lock PIN</strong>, if you set one, kept in the same encrypted
@@ -202,8 +233,8 @@
         </li>
       </ul>
 
-      <h2>4. Where the app connects</h2>
-      <p>The app makes network connections in exactly three situations:</p>
+      <h2>5. Where the app connects</h2>
+      <p>The app makes network connections in exactly four situations:</p>
       <ul>
         <li>
           <strong>To your IPTV provider.</strong> Your credentials are sent to the server address
@@ -216,6 +247,10 @@
           loaded from whatever URLs your provider returns, which may be hosted elsewhere.
         </li>
         <li>
+          <strong>To Google's advertising servers</strong>, to request and display ads and to show
+          the consent form, as described in section 3.
+        </li>
+        <li>
           <strong>To your local network,</strong> when you open the cast menu. The app searches your
           own Wi-Fi network for a receiver to play to. This is the only reason it requests the
           <code>CHANGE_WIFI_MULTICAST_STATE</code> permission. Nothing about this search leaves your
@@ -223,35 +258,41 @@
         </li>
       </ul>
 
-      <h2>5. Permissions</h2>
+      <h2>6. Permissions</h2>
       <p>
-        The app requests internet access, and <code>CHANGE_WIFI_MULTICAST_STATE</code> for the local
-        cast-device search described above. It does not request access to your location, camera,
+        The app requests internet access; <code>CHANGE_WIFI_MULTICAST_STATE</code> for the local
+        cast-device search described above; the advertising-ID permissions
+        (<code>AD_ID</code> and Android's ad-services permissions) used by Google's ads SDK; and
+        system permissions that need no approval, for checking network status and keeping the
+        screen awake during playback. It does not request access to your location, camera,
         microphone, contacts, or photo and media library.
       </p>
 
-      <h2>6. Children</h2>
+      <h2>7. Children</h2>
       <p>
-        This app is not directed at children and the developer does not knowingly collect any data
-        from anyone, including children. Because the content comes from a provider you supply, the
-        app includes an optional parental lock that can hide categories behind a PIN.
+        This app is intended for adults and is not directed at children. Because the content comes
+        from a provider you supply, the app includes an optional parental lock that can hide
+        categories behind a PIN. The developer does not knowingly collect any data from anyone,
+        including children.
       </p>
 
-      <h2>7. Deleting your data</h2>
+      <h2>8. Deleting your data</h2>
       <p>
         Uninstalling the app, or clearing its data from your device's application settings, removes
-        everything described in section 3 permanently. There is no copy held anywhere else, so there
-        is nothing for you to request the deletion of and no account for you to close.
+        everything described in section 4 permanently. The developer holds no copy, so there is
+        nothing for you to request the deletion of and no account for you to close. Data processed
+        by Google for advertising is governed by Google's privacy policy; resetting or deleting your
+        advertising ID, as described in section 3, disconnects it from your device.
       </p>
 
-      <h2>8. Changes to this policy</h2>
+      <h2>9. Changes to this policy</h2>
       <p>
-        If a future version of the app introduces advertising, analytics or crash reporting, this
-        page and the app's store listing will be updated before that version is published, and the
-        effective date above will change.
+        If a future version of the app changes what is described here, this page and the app's
+        store listings will be updated before that version is published, and the effective date
+        above will change.
       </p>
 
-      <h2>9. Contact</h2>
+      <h2>10. Contact</h2>
       <p>
         Questions about this policy can be sent to
         <a href="mailto:mehmetburakyavuzz@gmail.com">mehmetburakyavuzz@gmail.com</a>.
@@ -262,13 +303,20 @@
       <h1 lang="tr">Gizlilik Politikası — Telecast IPTV Player</h1>
       <div lang="tr">
         <p class="meta">Uygulama kimliği: <code>com.telecast.iptvplayer</code></p>
-        <p class="meta">Yürürlük tarihi: 20 Eylül 2026</p>
+        <p class="meta">Yürürlük tarihi: 21 Aralık 2026</p>
 
         <div class="lede">
           <p>
-            <strong>Telecast IPTV Player hiçbir kişisel veri toplamaz.</strong> Oluşturulacak bir
-            hesap yoktur, geliştiriciye hiçbir şey gönderilmez ve uygulamada reklam, analitik ya da
-            çökme raporlama servisi bulunmaz. Girdiğiniz her şey cihazınızda kalır.
+            <strong>Telecast IPTV Player'ın geliştiricisi hiçbir kişisel veri toplamaz.</strong>
+            Oluşturulacak bir hesap yoktur, geliştiriciye hiçbir şey gönderilmez; IPTV kimlik
+            bilgileriniz, katalogunuz ve izleme geçmişiniz cihazınızda kalır.
+          </p>
+          <p>
+            <strong>Uygulama, Google AdMob tarafından sunulan reklamlar gösterir.</strong> Bu
+            reklamları sunmak ve ölçmek için Google'ın reklam SDK'sı, 3. bölümde anlatılan bazı
+            cihaz verilerini toplar. Yasanın gerektirdiği yerlerde (örneğin AEA, Birleşik Krallık ve
+            İsviçre) herhangi bir reklam istenmeden önce onayınız sorulur ve bu tercihinizi daha
+            sonra uygulamanın ayarlarından değiştirebilirsiniz.
           </p>
         </div>
 
@@ -282,13 +330,15 @@
           Kullanmak için, halihazırda abonesi olduğunuz bir IPTV servisinin adresini ve kimlik
           bilgilerini girersiniz (Xtream Codes paneli veya M3U listesi). Gördüğünüz tüm içerik o
           servisten gelir. Uygulamanın geliştiricisinin hiçbir IPTV sağlayıcısıyla bağı yoktur ve
-          bir sağlayıcının neler sunduğu üzerinde denetimi ya da bilgisi yoktur.
+          bir sağlayıcının neler sunduğu üzerinde denetimi ya da bilgisi yoktur. Uygulamayı yalnızca
+          izlemeye hakkınız olan içeriklerle kullanın.
         </p>
 
-        <h2>2. Toplanan veri: yok</h2>
+        <h2>2. Geliştiricinin topladığı veri: yok</h2>
         <p>
-          Geliştirici hiçbir veri toplamaz, almaz ve saklamaz. Somut olarak bu uygulama şunları
-          toplamaz:
+          Geliştirici hiçbir veri toplamaz, almaz ve saklamaz. Uygulamanın bağlanacağı, geliştirici
+          tarafından işletilen bir sunucu yoktur; uygulamada analitik veya çökme raporlama servisi
+          bulunmaz. Özellikle geliştirici şunları hiçbir zaman almaz:
         </p>
         <ul>
           <li>
@@ -297,17 +347,44 @@
           <li>IPTV sağlayıcı adresiniz, kullanıcı adınız veya şifreniz;</li>
           <li>ne izlediğiniz, ne aradığınız veya neyi favorilediğiniz;</li>
           <li>konumunuz;</li>
-          <li>rehberiniz, fotoğraflarınız, dosyalarınız veya diğer medyanız;</li>
-          <li>reklam kimliği;</li>
-          <li>kullanım veya analitik verisi;</li>
-          <li>çökme veya tanılama raporu.</li>
+          <li>rehberiniz, fotoğraflarınız, dosyalarınız veya diğer medyanız.</li>
+        </ul>
+
+        <h2>3. Reklamlar (Google AdMob)</h2>
+        <p>
+          Uygulamadaki reklamlar Google LLC'nin (AEA ve İsviçre'deki kullanıcılar için Google
+          Ireland Limited) bir hizmeti olan Google AdMob tarafından sağlanır. Bir reklam
+          istendiğinde Google'ın SDK'sı, Google'ın kendi gizlilik politikası kapsamında şunları
+          toplar ve işler:
+        </p>
+        <ul>
+          <li>cihazınızın reklam kimliği ve uygulama grubu kimliği;</li>
+          <li>IP adresiniz; genel (hassas olmayan) konumunuzu tahmin etmek için kullanılabilir;</li>
+          <li>cihaz modeli, işletim sistemi ve uygulama sürümü gibi cihaz ve uygulama bilgileri;</li>
+          <li>görüntüleme ve dokunma gibi reklamlarla etkileşimleriniz;</li>
+          <li>reklamların yüklenmesi ve performansıyla ilgili tanılama verileri.</li>
         </ul>
         <p>
-          Uygulamanın bu sürümünde reklam, analitik servisi ve çökme raporlama servisi yoktur.
-          Uygulamanın bağlanacağı, geliştirici tarafından işletilen bir sunucu bulunmamaktadır.
+          Google bu verileri reklam sunmak, reklamları ölçmek, aynı reklamı ne sıklıkla gördüğünüzü
+          sınırlamak ve sahtekârlığı önlemek için kullanır. Reklamlar hiçbir zaman oynayan bir
+          videonun üzerinde gösterilmez.
+        </p>
+        <p>
+          <strong>Tercihleriniz.</strong> AEA, Birleşik Krallık ve İsviçre'de uygulama, herhangi bir
+          reklam istemeden önce Google'ın onay formunu gösterir; formu istediğiniz zaman uygulamanın
+          ayarlarından yeniden açabilirsiniz. Her Android cihazda reklam kimliğinizi
+          <em>Ayarlar → Gizlilik → Reklamlar</em> altından sıfırlayabilir veya silebilirsiniz; bu,
+          kimliğin kişiselleştirilmiş reklamlar için kullanılmasını durdurur. Google'ın kendi
+          hizmetlerini kullanan uygulamalardan gelen verileri nasıl kullandığı
+          <a href="https://policies.google.com/technologies/partner-sites"
+            >policies.google.com/technologies/partner-sites</a
+          >
+          adresinde, Google'ın gizlilik politikası ise
+          <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> adresinde
+          anlatılır.
         </p>
 
-        <h2>3. Cihazınızda saklananlar</h2>
+        <h2>4. Cihazınızda saklananlar</h2>
         <p>
           Uygulama aşağıdakileri yalnızca cihazınızda saklar. Bunların hiçbiri geliştiriciye veya
           herhangi bir üçüncü tarafa iletilmez:
@@ -325,7 +402,7 @@
           </li>
           <li>
             <strong>Tercihleriniz ve geçmişiniz</strong> — favoriler, kaldığınız yer bilgisi, dil ve
-            oynatma ayarları.
+            oynatma ayarları; ödüllü bir reklam izlediyseniz reklamsız sürenizin ne zaman bittiği.
           </li>
           <li>
             <strong>Ebeveyn kilidi PIN'iniz</strong> — ayarladıysanız, kimlik bilgilerinizle aynı
@@ -333,8 +410,8 @@
           </li>
         </ul>
 
-        <h2>4. Uygulama nereye bağlanır</h2>
-        <p>Uygulama yalnızca şu üç durumda ağ bağlantısı kurar:</p>
+        <h2>5. Uygulama nereye bağlanır</h2>
+        <p>Uygulama yalnızca şu dört durumda ağ bağlantısı kurar:</p>
         <ul>
           <li>
             <strong>IPTV sağlayıcınıza.</strong> Kimlik bilgileriniz, girdiğiniz sunucu adresine
@@ -348,6 +425,10 @@
             barındırılıyor olabilir.
           </li>
           <li>
+            <strong>Google'ın reklam sunucularına</strong>, 3. bölümde anlatıldığı gibi reklam
+            istemek, göstermek ve onay formunu açmak için.
+          </li>
+          <li>
             <strong>Yerel ağınıza</strong>, cast menüsünü açtığınızda. Uygulama, yayını
             gönderebileceği bir alıcı için kendi Wi-Fi ağınızı tarar.
             <code>CHANGE_WIFI_MULTICAST_STATE</code> iznini istemesinin tek sebebi budur. Bu aramaya
@@ -355,35 +436,41 @@
           </li>
         </ul>
 
-        <h2>5. İzinler</h2>
+        <h2>6. İzinler</h2>
         <p>
-          Uygulama internet erişimi ile yukarıda anlatılan yerel cast cihazı araması için
-          <code>CHANGE_WIFI_MULTICAST_STATE</code> iznini ister. Konum, kamera, mikrofon, rehber,
-          fotoğraf ve medya erişimi istemez.
+          Uygulama internet erişimini; yukarıda anlatılan yerel cast cihazı araması için
+          <code>CHANGE_WIFI_MULTICAST_STATE</code> iznini; Google'ın reklam SDK'sının kullandığı
+          reklam kimliği izinlerini (<code>AD_ID</code> ve Android'in reklam hizmetleri izinleri) ve
+          onay gerektirmeyen, ağ durumunu kontrol etmeye ve oynatma sırasında ekranı açık tutmaya
+          yarayan sistem izinlerini ister. Konum, kamera, mikrofon, rehber, fotoğraf ve medya
+          erişimi istemez.
         </p>
 
-        <h2>6. Çocuklar</h2>
+        <h2>7. Çocuklar</h2>
         <p>
-          Bu uygulama çocuklara yönelik değildir ve geliştirici, çocuklar dahil hiç kimseden bilerek
-          veri toplamaz. İçerik sizin sağladığınız bir servisten geldiği için uygulama, kategorileri
-          bir PIN arkasına gizleyebilen isteğe bağlı bir ebeveyn kilidi içerir.
+          Bu uygulama yetişkinlere yöneliktir ve çocuklara yönelik değildir. İçerik sizin
+          sağladığınız bir servisten geldiği için uygulama, kategorileri bir PIN arkasına
+          gizleyebilen isteğe bağlı bir ebeveyn kilidi içerir. Geliştirici, çocuklar dahil hiç
+          kimseden bilerek veri toplamaz.
         </p>
 
-        <h2>7. Verilerinizin silinmesi</h2>
+        <h2>8. Verilerinizin silinmesi</h2>
         <p>
-          Uygulamayı kaldırmak ya da cihazınızın uygulama ayarlarından verilerini temizlemek, 3.
-          bölümde anlatılan her şeyi kalıcı olarak siler. Başka hiçbir yerde kopyası tutulmadığı
-          için silinmesini talep edeceğiniz bir kayıt ve kapatacağınız bir hesap yoktur.
+          Uygulamayı kaldırmak ya da cihazınızın uygulama ayarlarından verilerini temizlemek, 4.
+          bölümde anlatılan her şeyi kalıcı olarak siler. Geliştiricide hiçbir kopya bulunmadığı için
+          silinmesini talep edeceğiniz bir kayıt ve kapatacağınız bir hesap yoktur. Google'ın reklam
+          amacıyla işlediği veriler Google'ın gizlilik politikasına tabidir; 3. bölümde anlatıldığı
+          gibi reklam kimliğinizi sıfırlamak veya silmek, bu verilerin cihazınızla bağını koparır.
         </p>
 
-        <h2>8. Bu politikadaki değişiklikler</h2>
+        <h2>9. Bu politikadaki değişiklikler</h2>
         <p>
-          Uygulamanın ileriki bir sürümünde reklam, analitik veya çökme raporlama devreye alınırsa,
-          o sürüm yayınlanmadan önce bu sayfa ve mağaza beyanı güncellenecek, yukarıdaki yürürlük
-          tarihi değişecektir.
+          Uygulamanın ileriki bir sürümü burada anlatılanları değiştirirse, o sürüm yayınlanmadan
+          önce bu sayfa ve mağaza beyanları güncellenecek, yukarıdaki yürürlük tarihi
+          değişecektir.
         </p>
 
-        <h2>9. İletişim</h2>
+        <h2>10. İletişim</h2>
         <p>
           Bu politikayla ilgili sorularınızı
           <a href="mailto:mehmetburakyavuzz@gmail.com">mehmetburakyavuzz@gmail.com</a> adresine
@@ -391,7 +478,7 @@
         </p>
       </div>
 
-      <footer>Telecast IPTV Player · com.telecast.iptvplayer · 20 September 2026</footer>
+      <footer>Telecast IPTV Player · com.telecast.iptvplayer · 21 December 2026</footer>
     </main>
   </body>
 </html>
