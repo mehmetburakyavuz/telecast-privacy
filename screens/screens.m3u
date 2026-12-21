@@ -1,0 +1,115 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Aurora Sports 1" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/aurora-sports-1.png" group-title="Sports",Aurora Sports 1
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Aurora Sports 2" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/aurora-sports-2.png" group-title="Sports",Aurora Sports 2
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-name="Summit Sports HD" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/summit-sports-hd.png" group-title="Sports",Summit Sports HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-name="Meridian Sports" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/meridian-sports.png" group-title="Sports",Meridian Sports
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Vertex Arena" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/vertex-arena.png" group-title="Sports",Vertex Arena
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-name="Harbor Football" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/harbor-football.png" group-title="Sports",Harbor Football
+https://test-streams.mux.dev/x36xhzz/./x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Orbit Motorsport" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/orbit-motorsport.png" group-title="Sports",Orbit Motorsport
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/./.m3u8
+#EXTINF:-1 tvg-name="Cascade Tennis" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/cascade-tennis.png" group-title="Sports",Cascade Tennis
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/./master.m3u8
+#EXTINF:-1 tvg-name="Meridian News 24" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/meridian-news-24.png" group-title="News",Meridian News 24
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/./bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Northline News" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/northline-news.png" group-title="News",Northline News
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/./master.m3u8
+#EXTINF:-1 tvg-name="Atlas World" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/atlas-world.png" group-title="News",Atlas World
+https://test-streams.mux.dev/x36xhzz/././x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Civic Report" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/civic-report.png" group-title="News",Civic Report
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/././.m3u8
+#EXTINF:-1 tvg-name="Daybreak News" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/daybreak-news.png" group-title="News",Daybreak News
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/././master.m3u8
+#EXTINF:-1 tvg-name="Nordic Cinema HD" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/nordic-cinema-hd.png" group-title="Movies",Nordic Cinema HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/././bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Silver Frame One" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/silver-frame-one.png" group-title="Movies",Silver Frame One
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/././master.m3u8
+#EXTINF:-1 tvg-name="Lumen Films" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/lumen-films.png" group-title="Movies",Lumen Films
+https://test-streams.mux.dev/x36xhzz/./././x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Noir Classics" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/noir-classics.png" group-title="Movies",Noir Classics
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/./././.m3u8
+#EXTINF:-1 tvg-name="Premiere Lane" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/premiere-lane.png" group-title="Movies",Premiere Lane
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/./././master.m3u8
+#EXTINF:-1 tvg-name="Cascade Drama" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/cascade-drama.png" group-title="Entertainment",Cascade Drama
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/./././bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Brightside TV" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/brightside-tv.png" group-title="Entertainment",Brightside TV
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/./././master.m3u8
+#EXTINF:-1 tvg-name="Orbit Sci-Fi" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/orbit-sci-fi.png" group-title="Entertainment",Orbit Sci-Fi
+https://test-streams.mux.dev/x36xhzz/././././x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Studio Nine" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/studio-nine.png" group-title="Entertainment",Studio Nine
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/././././.m3u8
+#EXTINF:-1 tvg-name="Comet Comedy" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/comet-comedy.png" group-title="Entertainment",Comet Comedy
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/././././master.m3u8
+#EXTINF:-1 tvg-name="Vertex Kids" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/vertex-kids.png" group-title="Kids",Vertex Kids
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/././././bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Little Harbor" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/little-harbor.png" group-title="Kids",Little Harbor
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/././././master.m3u8
+#EXTINF:-1 tvg-name="Doodle Toons" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/doodle-toons.png" group-title="Kids",Doodle Toons
+https://test-streams.mux.dev/x36xhzz/./././././x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Sprout Junior" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/sprout-junior.png" group-title="Kids",Sprout Junior
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/./././././.m3u8
+#EXTINF:-1 tvg-name="Atlas Documentary" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/atlas-documentary.png" group-title="Documentary",Atlas Documentary
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/./././././master.m3u8
+#EXTINF:-1 tvg-name="Wild Frontier" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/wild-frontier.png" group-title="Documentary",Wild Frontier
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/./././././bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Deep Blue Planet" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/deep-blue-planet.png" group-title="Documentary",Deep Blue Planet
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/./././././master.m3u8
+#EXTINF:-1 tvg-name="History Lens" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/history-lens.png" group-title="Documentary",History Lens
+https://test-streams.mux.dev/x36xhzz/././././././x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Lumen Music" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/lumen-music.png" group-title="Music",Lumen Music
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/././././././.m3u8
+#EXTINF:-1 tvg-name="Pulse Hits" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/pulse-hits.png" group-title="Music",Pulse Hits
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/././././././master.m3u8
+#EXTINF:-1 tvg-name="Velvet Jazz" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/velvet-jazz.png" group-title="Music",Velvet Jazz
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/././././././bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Bassline TV" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/bassline-tv.png" group-title="Music",Bassline TV
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/././././././master.m3u8
+#EXTINF:-1 tvg-name="Mondo Uno" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/mondo-uno.png" group-title="International",Mondo Uno
+https://test-streams.mux.dev/x36xhzz/./././././././x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Sol Latino" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/sol-latino.png" group-title="International",Sol Latino
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/./././././././.m3u8
+#EXTINF:-1 tvg-name="Nord Euro" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/nord-euro.png" group-title="International",Nord Euro
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/./././././././master.m3u8
+#EXTINF:-1 tvg-name="Kultura Plus" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/logos/kultura-plus.png" group-title="International",Kultura Plus
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/./././././././bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Nightfall Express" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/nightfall-express.jpg" group-title="Action",Nightfall Express
+https://download.blender.org/ED/elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Ironwood" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/ironwood.jpg" group-title="Action",Ironwood
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 tvg-name="Signal Lost" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/signal-lost.jpg" group-title="Action",Signal Lost
+https://download.blender.org/ED/elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Cobalt Sky" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/cobalt-sky.jpg" group-title="Action",Cobalt Sky
+https://download.blender.org/ED/elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Copper Coast" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/copper-coast.jpg" group-title="Action",Copper Coast
+https://download.blender.org/ED/./elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 tvg-name="The Quiet Harbour" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/the-quiet-harbour.jpg" group-title="Drama",The Quiet Harbour
+https://download.blender.org/demo/movies/ToS/./tears_of_steel_720p.mov
+#EXTINF:-1 tvg-name="Paper Lanterns" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/paper-lanterns.jpg" group-title="Drama",Paper Lanterns
+https://download.blender.org/ED/./elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Salt and Ember" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/salt-and-ember.jpg" group-title="Drama",Salt and Ember
+https://download.blender.org/ED/./elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Ashes of June" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/ashes-of-june.jpg" group-title="Drama",Ashes of June
+https://download.blender.org/ED/././elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Lantern Bay" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/lantern-bay.jpg" group-title="Drama",Lantern Bay
+https://download.blender.org/demo/movies/ToS/././tears_of_steel_720p.mov
+#EXTINF:-1 tvg-name="Meridian Drift" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/meridian-drift.jpg" group-title="Sci-Fi",Meridian Drift
+https://download.blender.org/ED/././elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Quiet Machines" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/quiet-machines.jpg" group-title="Sci-Fi",Quiet Machines
+https://download.blender.org/ED/././elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Northern Signal" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/northern-signal.jpg" group-title="Sci-Fi",Northern Signal
+https://download.blender.org/ED/./././elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Glass Mountain" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/glass-mountain.jpg" group-title="Sci-Fi",Glass Mountain
+https://download.blender.org/demo/movies/ToS/./././tears_of_steel_720p.mov
+#EXTINF:-1 tvg-name="The Long Winter" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/the-long-winter.jpg" group-title="Classics",The Long Winter
+https://download.blender.org/ED/./././elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Tidewater" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/tidewater.jpg" group-title="Classics",Tidewater
+https://download.blender.org/ED/./././elephantsdream-1024-h264-st-aac.mov
+#EXTINF:-1 tvg-name="The Ninth Bell" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/the-ninth-bell.jpg" group-title="Classics",The Ninth Bell
+https://download.blender.org/ED/././././elephantsdream-720-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Harbor Lights" tvg-logo="https://mehmetburakyavuz.github.io/telecast-privacy/screens/posters/harbor-lights.jpg" group-title="Classics",Harbor Lights
+https://download.blender.org/demo/movies/ToS/././././tears_of_steel_720p.mov
